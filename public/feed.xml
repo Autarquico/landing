@@ -5,8 +5,16 @@
     <link>https://autarqui.co/journal</link>
     <description>Ensayos sobre software, IA y autonomía operativa</description>
     <language>es</language>
-    <lastBuildDate>Fri, 13 Nov 2026 17:25:01 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:15:05 GMT</lastBuildDate>
     <atom:link href="https://autarqui.co/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>El método</title>
+      <link>https://autarqui.co/journal/el-metodo</link>
+      <guid isPermaLink="true">https://autarqui.co/journal/el-metodo</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Casi ningún fracaso de la IA en 2026 fue del modelo. Ford recontrata a los veteranos que despidió, EY retira un informe con citas inventadas, un agente borra producción en nueve segundos, el Home Office revisa el 0,3 %. Cuatro fallos de organización, tres razones y lo que haría yo: inventar el puesto de verificar, poner límites y no copiar el método de nadie.</description>
+      <author>info@autarqui.co (Alex)</author>
+    </item>
     <item>
       <title>De Gutenberg a Darwin</title>
       <link>https://autarqui.co/journal/de-gutenberg-a-darwin</link>

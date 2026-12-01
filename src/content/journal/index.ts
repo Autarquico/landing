@@ -1,3 +1,4 @@
+import elMetodo from './el-metodo.json'
 import deGutenbergADarwin from './de-gutenberg-a-darwin.json'
 import queVieneElLobo from './que-viene-el-lobo.json'
 import fijarLasFronteras from './fijar-las-fronteras.json'
@@ -23,6 +24,7 @@ export interface JournalArticle {
 }
 
 export const articles: JournalArticle[] = [
+  elMetodo as JournalArticle,
   deGutenbergADarwin as JournalArticle,
   queVieneElLobo as JournalArticle,
   fijarLasFronteras as JournalArticle,

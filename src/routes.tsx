@@ -27,6 +27,8 @@ export const routes: RouteRecord[] = [
   { path: '/en/legal/gdpr',          element: <GdprPage /> },
   { path: '/journal',                element: <JournalIndex locale="es" /> },
   { path: '/en/journal',             element: <JournalIndex locale="en" /> },
+  { path: '/journal/el-metodo', element: <JournalArticle locale="es" slug="el-metodo" /> },
+  { path: '/en/journal/el-metodo', element: <JournalArticle locale="en" slug="el-metodo" /> },
   { path: '/journal/de-gutenberg-a-darwin', element: <JournalArticle locale="es" slug="de-gutenberg-a-darwin" /> },
   { path: '/en/journal/de-gutenberg-a-darwin', element: <JournalArticle locale="en" slug="de-gutenberg-a-darwin" /> },
   { path: '/journal/que-viene-el-lobo', element: <JournalArticle locale="es" slug="que-viene-el-lobo" /> },
