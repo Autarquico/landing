@@ -60,18 +60,42 @@
   <url>
     <loc>https://autarqui.co/legal/terminos</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://autarqui.co/legal/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://autarqui.co/en/legal/terminos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autarqui.co/legal/terminos"/>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://autarqui.co/en/legal/terminos</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://autarqui.co/legal/terminos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://autarqui.co/en/legal/terminos"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://autarqui.co/legal/terminos"/>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://autarqui.co/legal/privacidad</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://autarqui.co/legal/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://autarqui.co/en/legal/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autarqui.co/legal/privacidad"/>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://autarqui.co/en/legal/privacidad</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://autarqui.co/legal/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://autarqui.co/en/legal/privacidad"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://autarqui.co/legal/privacidad"/>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://autarqui.co/legal/gdpr</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://autarqui.co/legal/gdpr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://autarqui.co/en/legal/gdpr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autarqui.co/legal/gdpr"/>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://autarqui.co/en/legal/gdpr</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://autarqui.co/legal/gdpr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://autarqui.co/en/legal/gdpr"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://autarqui.co/legal/gdpr"/>
     <lastmod>2026-12-01</lastmod>
   </url>

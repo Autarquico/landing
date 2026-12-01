@@ -12,9 +12,9 @@ const routes = [
   { id: 'firm',            paths: { es: '/firm',                en: '/en/firm' } },
   { id: 'work',            paths: { es: '/work',                en: '/en/work' } },
   { id: 'ayudas',          paths: { es: '/ayudas',              en: '/en/ayudas' } },
-  { id: 'terms',           paths: { es: '/legal/terminos' } },
-  { id: 'privacy',         paths: { es: '/legal/privacidad' } },
-  { id: 'gdpr',            paths: { es: '/legal/gdpr' } },
+  { id: 'terms',           paths: { es: '/legal/terminos',      en: '/en/legal/terminos' } },
+  { id: 'privacy',         paths: { es: '/legal/privacidad',    en: '/en/legal/privacidad' } },
+  { id: 'gdpr',            paths: { es: '/legal/gdpr',          en: '/en/legal/gdpr' } },
   { id: 'journal',         paths: { es: '/journal',             en: '/en/journal' } },
 ]
 
