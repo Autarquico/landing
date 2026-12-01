@@ -8,8 +8,13 @@ export const TerminosPage: React.FC = () => {
       <h2>1. Identificación del titular</h2>
       <p>
         El presente sitio web es propiedad de Autarquico Labs S.L.U., con NIF B93768125
-        (en adelante, "la Empresa"), con domicilio social en España y correo electrónico
-        de contacto: info@autarqui.co.
+        (en adelante, "la Empresa"), con domicilio social en Calle Bicacarera, 7, 38390
+        Santa Úrsula (Santa Cruz de Tenerife), y correo electrónico de contacto:
+        info@autarqui.co.
+      </p>
+      <p>
+        Inscrita en el Registro Mercantil de Santa Cruz de Tenerife, Sección 8,
+        Hoja TF‑77875, Inscripción 1ª.
       </p>
 
       <h2>2. Objeto</h2>

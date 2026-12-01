@@ -7,30 +7,33 @@ export const PrivacidadPage: React.FC = () => {
       <SEO routeId="privacy" locale="es" />
       <h2>1. Responsable del tratamiento</h2>
       <p>
-        Autarquico Labs S.L.U., con NIF B93768125 (en adelante, "el Responsable"), con correo
-        electrónico de contacto: info@autarqui.co, es el responsable del tratamiento de los
-        datos personales recogidos a través del sitio web autarqui.co.
+        Autarquico Labs S.L.U., con NIF B93768125 (en adelante, "el Responsable"), con
+        domicilio social en Calle Bicacarera, 7, 38390 Santa Úrsula (Santa Cruz de
+        Tenerife) y correo electrónico de contacto: info@autarqui.co, es el responsable
+        del tratamiento de los datos personales recogidos a través del sitio web
+        autarqui.co.
       </p>
 
       <h2>2. Datos que recogemos</h2>
       <p>Recogemos los siguientes datos personales:</p>
       <ul>
-        <li><strong>Dirección de correo electrónico:</strong> proporcionada voluntariamente a través del formulario de lista de espera.</li>
+        <li><strong>Datos del formulario de contacto:</strong> nombre, dirección de correo electrónico, empresa y el contenido del mensaje que nos facilite.</li>
+        <li><strong>Dirección de correo electrónico:</strong> proporcionada voluntariamente a través del formulario de suscripción al boletín.</li>
         <li><strong>Datos de navegación:</strong> dirección IP, tipo de navegador, páginas visitadas y tiempo de permanencia, recogidos mediante tecnologías estándar.</li>
       </ul>
 
       <h2>3. Finalidad del tratamiento</h2>
       <p>Los datos personales se tratan con las siguientes finalidades:</p>
       <ul>
-        <li>Gestionar la inscripción en la lista de espera del servicio.</li>
-        <li>Enviar comunicaciones relacionadas con el lanzamiento y novedades del producto.</li>
+        <li>Atender y responder las consultas y solicitudes de contacto que nos remita a través del formulario.</li>
+        <li>Gestionar la suscripción al boletín y enviar comunicaciones relacionadas con novedades y contenidos.</li>
         <li>Analizar el uso del sitio web para mejorar la experiencia del usuario.</li>
       </ul>
 
       <h2>4. Base jurídica</h2>
       <p>
         El tratamiento de datos se basa en el consentimiento del interesado (artículo
-        6.1.a del RGPD), otorgado al facilitar su correo electrónico en el formulario
+        6.1.a del RGPD), otorgado al facilitar sus datos en el formulario de contacto o
         de suscripción. Para datos de navegación, la base es el interés legítimo del
         Responsable (artículo 6.1.f del RGPD) en mejorar el servicio.
       </p>
@@ -44,10 +47,12 @@ export const PrivacidadPage: React.FC = () => {
 
       <h2>6. Destinatarios</h2>
       <p>
-        Los datos personales no se cederán a terceros salvo obligación legal. Se
-        podrán utilizar servicios de terceros (proveedores de email, alojamiento web)
-        que actuarán como encargados del tratamiento conforme al artículo 28 del RGPD,
-        con los que se han suscrito los correspondientes acuerdos de tratamiento.
+        Los datos personales no se cederán a terceros salvo obligación legal. Para la
+        prestación del servicio se utilizan proveedores que actúan como encargados del
+        tratamiento conforme al artículo 28 del RGPD, con los que se han suscrito los
+        correspondientes acuerdos de tratamiento: <strong>Cloudflare, Inc.</strong>
+        (infraestructura y procesamiento de los formularios) y <strong>Resend</strong>
+        (envío de correo electrónico transaccional y boletines).
       </p>
 
       <h2>7. Derechos del interesado</h2>

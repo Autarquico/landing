@@ -92,7 +92,7 @@ export const Footer: React.FC = () => {
         {/* Bottom */}
         <div className="pt-8 border-t border-white/10 space-y-2">
           <p className="text-center text-sm text-white/50">
-            Santa Úrsula, Tenerife · Islas Canarias · España
+            Autarquico Labs S.L.U. · Calle Bicacarera, 7, 38390 Santa Úrsula · Tenerife, Islas Canarias · España
           </p>
           <p className="text-center text-sm text-white/50">
             {t('footer.copyright', { year: currentYear })}
